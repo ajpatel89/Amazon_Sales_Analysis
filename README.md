@@ -69,4 +69,6 @@ This project successfully demonstrates my ability to solve real-world e-commerce
 By completing this project, I have gained a deeper understanding of how SQL can be used to tackle complex data problems and drive business decision making.  
 
 ## Entity Relationship Diagram (ERD)
-![ERD](https://github.com/ajpatel89/Amazon_Sales_Analysis/blob/main/assets/amazon_sales_schema_simple.png)
+![ERD](https://github.com/ajpatel89/Amazon_Sales_Analysis/blob/main/assets/amazon_sales_schema_simple.png)  
+
+
