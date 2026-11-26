@@ -39,3 +39,34 @@ Key business problems identified:
 4. High customer acquisition costs with a low customer retention rate.
 
 ## Solving Business Problems
+### Solutions Implemented:
+- Restock Prediction - by forecasting product demand based on past sales, I optimised restocking cycles, minimising stockout.
+- Product Performance - identified high return products and optimised their sales strategies, such as product. bundling and price adjustments,
+- Shipping Optimisation - analysed shipping times and delivery providers to recommend better logistic strategies and improve customer satisfaction.
+- Customer Segmentation - conducted RFM _(Recency, Frequency & Monetary)_ analysis to target marketing efforts towards "At Risk" customers, improving retention and loyalty.
+
+## Objective
+The primary objective of this project is the showcase SQL proficiency through complex queries that address real world e-commerce business challenges. 
+
+The analysis covers various aspects of e-commerce operations, including;
+- Customer behaviour
+- Sales Trends
+- Inventory Management
+- Payment and Shipping Analysis
+- Forecasting and Product Performance
+
+## Learning Outcomes
+This project enable me to: 
+- Design and implement a normalised database schema
+- Clean and pre-process real-world datasets for analysis
+- Use advanced SQL techniques, including window functions, CTEs, subqueries and joins
+- Conduct in depth business analysis using SQL
+- Optimised query performance and handle large datasets efficiently
+
+## Conclusion
+This project successfully demonstrates my ability to solve real-world e-commerce problems using structured queries. From improving customer retention to optimising inventory and logistics, the project provides valuable insights into operational challenges and solutions,
+
+By completing this project, I have gained a deeper understanding of how SQL can be used to tackle complex data problems and drive business decision making.  
+
+## Entity Relationship Diagram (ERD)
+![ERD](https://github.com/ajpatel89/Amazon_Sales_Analysis/blob/main/assets/amazon_sales_schema_simple.png)
