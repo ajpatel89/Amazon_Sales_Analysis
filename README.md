@@ -15,5 +15,14 @@ An ERD diagram is included to visually represent the database schema and relatio
 - THese tables are designed with Primary Keys, Foreign Key Constraints, and proper indexing to maintain data integrity and optimise query performance.
 - You can find the SQL script for setting up the database [here](https://github.com/ajpatel89/Amazon_Sales_Analysis/blob/main/scripts/1.%20create_tables.sql).
 
+### Constraints
+- Referential integrity is enforced using foreign keys.
+- Default values and data types are applied where necessary to maintain consistency.
+- Uniqueness is guaranteed for fields like: product_id, order_id, and customer_id.
+
+## Task: Data Cleaning
+I cleaned the dataset by:
+  - Removing duplicates - duplicates in the customer and order tables were identified and removed.
+  - Handling missing values - null values in critical fields (e.g: customer_address, payment_status) were either filled with default values or handled using appropriate methods.
 
 
