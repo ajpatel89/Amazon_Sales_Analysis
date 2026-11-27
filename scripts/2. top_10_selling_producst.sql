@@ -1,7 +1,7 @@
 /* 
-1. Top Selling Products
-    - Query top 10 products by total sales value.
-    - Challenge: Include product name, total quantity sold and total sales value.
+Top Selling Products
+- Query top 10 products by total sales value.
+- Challenge: Include product name, total quantity sold and total sales value.
 */
 
 -- Add total_sales column
